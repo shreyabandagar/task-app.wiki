@@ -31,4 +31,36 @@ CI (Continuous Integration)
  Multi-Stage Builds
  A Dockerfile technique where multiple 
 FROM instructions are used to create cleaner,
- smaller images by separating build and runtime environments. Great for optimizing imag
+ smaller images by separating build and runtime environments. Great for optimizing image size and security.
+ GitHub Actions Basics
+ Workflows YAML files that define automated processes CI/CD.
+ Jobs A group of steps that run in the same environment.
+ Steps Individual tasks like checking out code, installing dependencies, or running
+ tests.
+ Triggers Events that initiate workflows, like 
+Docker Deployment Methods
+ push , 
+pull_request , or 
+schedule .
+ Local Deployment Running Docker containers on your development machine or on
+prem servers.
+ Cloud Deployment Deploying containers on cloud platforms AWS, Azure, GCP
+ using services like ECS, AKS, GKE, or AppRunner.
+ 🟢🔵
+ Blue-Green Deployment
+ Maintains two environments Blue and Green). One is live while the other is idle. You
+ deploy to the idle one and switch traffic to it once verified, ensuring zero downtime.
+ 🐤
+ Canary Deployment
+Releases new updates to a small subset of users before rolling it out to everyone. It’s a
+ way to test in production without impacting all users.
+ 🔁
+ Rolling Deployment
+ Updates instances in batches without downtime. Gradually replaces old versions with
+ new ones, reducing risk while keeping the system available.
+ ☁
+ Cloud Provisioning Basics
+ EC2 Elastic Compute Cloud) A virtual server in AWS used to run applications.
+ Firewall Rules Security rules that control inbound/outbound traffic to instances.
+ Ports Communication endpoints (e.g., port 80 for HTTP, 443 for HTTPS, 22 for SSH
+ that must be open for specific services to work
